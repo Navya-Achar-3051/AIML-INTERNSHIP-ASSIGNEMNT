@@ -1,8 +1,0 @@
-React Hooks: 
-1. what is  state?
-	useState: 
-2.event handling:
-3.rendering list:
-	{users.map(user =>(
-	  <li key={user.id>{user.name}</li>
-	)

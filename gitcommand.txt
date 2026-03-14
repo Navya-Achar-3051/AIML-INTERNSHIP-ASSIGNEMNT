@@ -1,0 +1,27 @@
+STEP 1 : INSTALL LATEST VERSION OF GIT
+STEP 2: CREATE ACCOUNT IN GITHUB
+STEP 3: CREATE A REPO IN GITHUB
+STEP 4: OPEN THE FOLDER OF ASSIGMENT IN VSCODE->OPEN THE TERMINAL(MAKE SURE THE ROOT PATH NAME IS CORRECT)
+        => INITIALIZE GIT:
+        git init
+        => ADD FILES TO GIT
+        git add .
+        =>COMMIT FILES
+        git commit -m "give any name u want"
+        => CONNECT TO GITHUB REPO
+        git branch -M main
+
+        (go to github u will find the path of the repo -copy paste and run it-looks like this )
+        git remote add origin https://github.com/Navya-Achar-3051/FSWD-INTERNSHIP-ASSIGNMENT.git
+
+        =>PUSH FILES TO GITHUB & REFRESH THE REPO TO SEE THE FILES THAT IS UPLOADED
+        git push -u origin main
+
+
+        //updating assignments - suppose u are adding new files or folders to same directory
+        git add .
+        git commit -m "updated name"
+        git push
+
+
+        //REFRESH THE REPOSITORY TO SEE THE UPDATED FILE.
