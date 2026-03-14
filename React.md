@@ -1,0 +1,116 @@
+&nbsp;**REACT JS FRAMEWORKS:**
+
+
+
+**WHAT REACT?**
+
+**IT IS A JS LIBRARY USED TO BUILD USER INTERFACES.**
+
+**DEVELOPED BY FACEBOOK**
+
+**USED FOR SPA**
+
+
+
+**WHY REACT?**
+
+* **FAST PERFORMANCE(VIRTUAL DOM)**
+* **COMPONENT BASED ARCHITECTURE**
+* **REUSABLE CODE**
+* **STRONG COMMUNITY \& JOB DEMAND**
+
+
+
+**WHERE REACT USED?**
+
+* **FACEBOOK, INSTAAGRAM, NETFLIX, AIRBNB**
+* **DASHBOARDS, ADMIN PANELS, E- COMMERCE APPS.**
+
+
+
+**PREQUISITIES:**
+
+* **HTML, CSS**
+* **JS**
+
+
+
+**HOW REACT WORKS:**
+
+* **REACT RUNS IN THE BROWSER**
+* **USES COMPONENTS INSTEAD OF PAGES**
+* **UPDATES UI WITHOUT REFRESH THE PAGE.**
+
+
+
+**REACT SETUP:**
+
+* **CREATE REACT APP**
+* **VITE(FAST \& MODERN)**
+* **NODE JS** 
+* **APP.JS -> COMPNENTS**
+
+
+
+**WHAT IS JSX?**
+
+**JAVA SCRIPT +HTML SYNTAX, MAKES UI READABLE AND DECLARITVE**
+
+**EX: CONST ELE = <h1>HELLO EVERYONE</h1>;**
+
+
+
+**WHY JSX:**
+
+**EASIER FOR UI CREATION, PREVENT XSS ATTACKS(SECURE CODE PRACTISING), LOOKS LIKE HTML BUT WORKS AS JS.**
+
+
+
+**COMPONENTS:**
+
+* **FUNCTION COMPONENTS**
+* **EACH COMPONENT IS A FUNCTION RETURNS JSX.**
+*  **EX: FUNCTION Hello(){**
+* 
+**&nbsp;	return <h2>Welcome</h2>;
+      }**
+
+
+
+**COMPONENTS RULES:**
+
+**COMPONENT NAME MUST START WITH CAPTIAL LETTER**
+
+**MUST RETURN SINGLE PARENT ELEMENT.**
+
+
+
+**WHAT ARE PROPS?**
+
+* **PROPS = PROPERTIES**
+* **USED TO PASS DATA FROM PARENT TO CHILD**
+* **READ - ONLY (CANNOT BE MODIFED)**
+
+
+
+**<Student name="Navya" role="Coperate Trainer"/> - parent**
+
+
+
+**function Student(props){                         - inheriting the parent**
+
+  **return <h3>{props.name} - {props.role}</h3>**
+
+**}**
+
+
+
+**WHY PROPS:**
+
+* **RESUABALITITY**
+* **DYNAMAIC UI**
+
+
+
+
+
